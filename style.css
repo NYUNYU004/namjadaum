@@ -337,3 +337,6 @@ body{letter-spacing:0}
 
 /* v40 compact desktop visit area and concise technique heading */
 .tech .cards{margin-top:24px}.tech>h2{margin-bottom:0}@media(min-width:760px){.hours{width:90%;max-width:960px;margin:0 auto;padding:20px 0}.hours .twocol>div{padding-block:8px}.hours .note{margin-top:16px;padding:10px 16px}.tech .cards{margin-top:32px}}
+
+/* v41 remove redundant desktop gap below visit notice */
+@media(min-width:760px){.slide[data-index='0'] .hours+.tech{margin-top:0}.hours{padding-bottom:20px}}
