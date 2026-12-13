@@ -311,3 +311,6 @@ body{letter-spacing:0}
 
 /* v31 compact technique cards */
 .tech article{padding-bottom:20px}.tech b{margin-top:16px}.tech article h3{line-height:1.3}.tech article p{margin-top:8px;line-height:1.5}.tech article img[src$='a_clean_modern_grayscale_3d_rendered_illustratio.png']{object-fit:contain;background:#a9aaa8;object-position:center}
+
+/* v32: seamless full-bleed growth illustration, preserve all labels */
+.tech article img[src$='a_clean_modern_grayscale_3d_rendered_illustratio.png']{object-fit:fill;background:none;object-position:center}
