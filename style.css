@@ -340,3 +340,6 @@ body{letter-spacing:0}
 
 /* v41 remove redundant desktop gap below visit notice */
 @media(min-width:760px){.slide[data-index='0'] .hours+.tech{margin-top:0}.hours{padding-bottom:20px}}
+
+/* v42 free map link */
+.map-preview{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:180px;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--accent);text-decoration:none;text-align:center}.map-preview strong{font-size:20px}.map-preview span{font-size:14px}.map-link-label{font-weight:600;margin-top:8px}.home-map-layout{display:grid;gap:20px}.location-page .map-preview{margin-bottom:20px}@media(min-width:760px){.home-map-layout{grid-template-columns:1fr 1fr;align-items:center}.map-preview{min-height:200px}}
