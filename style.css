@@ -314,3 +314,6 @@ body{letter-spacing:0}
 
 /* v32: seamless full-bleed growth illustration, preserve all labels */
 .tech article img[src$='a_clean_modern_grayscale_3d_rendered_illustratio.png']{object-fit:fill;background:none;object-position:center}
+
+/* v33 */
+.tech article img[src$='file_0000000003d88206a8603186362d4a63.png']{object-fit:cover;object-position:center;aspect-ratio:1.39;background:none}
