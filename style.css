@@ -320,3 +320,8 @@ body{letter-spacing:0}
 
 /* v35 */
 .tech article img[src$='growth-v35.webp']{object-fit:cover;object-position:center;aspect-ratio:1.39;background:none}
+
+/* v36: shared alignment and centered check */
+.hours .note{display:flex;align-items:center;justify-content:center;gap:8px;line-height:1.5;text-align:center}.hours .note:before{content:none}.hours .note .visit-check{width:20px;height:20px;flex:0 0 20px;margin:0;stroke:none;fill:var(--accent)}.visit-check path{fill:none;stroke:var(--card);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:760px){.hero{padding-inline:5%}.hours{max-width:none;margin:0 5%;padding:24px 0}.hours .twocol{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.hours .twocol>div{display:grid;grid-template-columns:32px 132px;justify-content:center;align-items:center;gap:16px;padding:12px 0}.hours .twocol svg{width:32px;height:32px}.hours .note{margin:24px 0 0;padding:12px 16px}.tech{margin-top:24px;padding-inline:5%}.tech .cards{gap:24px}.slide[data-index="0"] main>section:last-child{padding-inline:5%}}
+@media(min-width:760px) and (max-width:900px){.hours .twocol>div{grid-template-columns:32px 112px;gap:12px}}
