@@ -331,3 +331,6 @@ body{letter-spacing:0}
 
 /* v38 typography hierarchy */
 .hero small{color:#9cd9bf}.hours .twocol .visit-copy{font-weight:600}.hours .twocol .visit-copy strong{font-weight:400}
+
+/* v39 visit information optical alignment */
+.hours .twocol .visit-copy{line-height:1.4}.hours .twocol .visit-copy strong{line-height:1.4;margin-top:4px}.hours .twocol>div{min-width:0}.hours .twocol svg{box-sizing:border-box}@media(max-width:759px){.hours{padding-block:20px}.hours .twocol>div{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:4px 0}.hours .twocol svg{width:24px;height:24px;margin:0;flex:none}.hours .twocol .visit-copy{text-align:center}.hours .note{margin-top:16px}}@media(min-width:760px){.hours .twocol>div{padding-block:12px}.hours .twocol .visit-copy strong{margin-top:4px}}
