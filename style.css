@@ -305,3 +305,6 @@ body{letter-spacing:0}
 
 /* v29 technique refinement */
 .tech>.accent{border:0;padding-left:0;color:#9cd9bf;font-weight:500;line-height:1.5}.tech h2{font-weight:650;letter-spacing:-.025em;line-height:1.35}.tech>p{font-weight:400;line-height:1.7}.tech article{border-radius:12px;padding-bottom:24px}.tech b{background:none;color:#438c72;width:auto;text-align:left;border-radius:0;margin:18px 24px 8px;font-size:15px;font-weight:600}.tech article h3{margin:0 24px;font-weight:600;line-height:1.4}.tech article p{margin:12px 24px 0;font-weight:400;line-height:1.7;opacity:.85}.tech article img{aspect-ratio:1.39;object-fit:cover}.tech .cards{align-items:stretch}@media(min-width:760px){.tech h2{font-size:clamp(28px,3vw,40px)}.tech article h3{font-size:clamp(17px,1.7vw,23px)}}@media(max-width:759px){.tech h2{max-width:85%;font-size:clamp(23px,6vw,34px)}.tech>p{max-width:85%}.tech b{margin-top:16px}}
+
+/* v30: preserve full growth diagram */
+.tech article img[src$='a_clean_modern_grayscale_3d_rendered_illustratio.png']{object-fit:contain;background:#f3f4f3}
