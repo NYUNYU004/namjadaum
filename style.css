@@ -351,3 +351,6 @@ body{letter-spacing:0}
 
 /* v45 concise home directions only */
 .home-directions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}.home-map-thumb{display:block;overflow:hidden;border-radius:12px}.home-map-thumb img{display:block;width:100%;height:220px;object-fit:cover;object-position:50% 48%}.home-directions-copy{min-width:0}.home-directions-copy strong{font-size:20px}.home-directions-copy p{font-size:14px;line-height:1.5;margin:8px 0 16px}.home-directions-copy .cta{margin:0}@media(max-width:759px){.home-directions{grid-template-columns:1fr;gap:16px}.home-map-thumb img{height:180px}.home-directions-copy strong{font-size:17px}.home-directions-copy .cta{width:100%;max-width:none}}
+
+/* v46: preserve complete map */
+.home-map-thumb img,.location-map img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;max-height:none}.home-map-thumb{max-width:440px;width:100%;justify-self:center}@media(max-width:759px){.home-map-thumb{max-width:360px}}
