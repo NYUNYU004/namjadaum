@@ -281,3 +281,24 @@ body{letter-spacing:0}
 .more{margin:0 0 28px}
 .more h2{font-weight:600;letter-spacing:0}
 }
+
+/* Approved hero and desktop visit information v28 */
+.hero{justify-content:center;min-height:265px;padding:32px 5%;text-align:left}
+.hero small{margin:0 0 16px;line-height:1.5}
+.hero h1{margin:0 0 20px;line-height:1.35;letter-spacing:-.02em}
+.hero p{margin:0;max-width:none;line-height:1.7;letter-spacing:0;font-size:clamp(12px,3.45vw,16px)}
+.hours .twocol .visit-copy{display:block}
+@media(min-width:760px){
+.hero{min-height:clamp(350px,36vw,460px);padding:64px 6%}
+.hero small{margin-bottom:20px;font-size:15px}
+.hero h1{margin-bottom:24px;font-size:clamp(32px,3.4vw,46px)}
+.hero p{font-size:17px}
+.hours{display:block;max-width:960px;margin:0 auto;padding:28px 24px;border:0}
+.hours .twocol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0;border:0;gap:0;text-align:left;font-size:16px}
+.hours .twocol>div{display:flex;align-items:center;justify-content:center;gap:18px;padding:8px 12px}
+.hours .twocol svg{width:36px;height:36px;flex:none;margin:0}
+.hours .twocol .visit-copy{font-weight:550;line-height:1.5}
+.hours .twocol strong{font-size:16px;font-weight:400;margin-top:4px}
+.hours .note{margin:24px 0 0;padding:10px 16px;min-height:44px;font-size:16px;line-height:24px}
+}
+@media(max-width:759px){.hero{min-height:265px;padding-block:32px}.hero p{white-space:normal}.hours .twocol .visit-copy{font-weight:inherit}}
