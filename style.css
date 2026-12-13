@@ -328,3 +328,6 @@ body{letter-spacing:0}
 
 /* v37 independent location section */
 .slide[data-index="0"] .home-gallery{padding:32px 5%;}.home-gallery .gallery{margin-bottom:0!important}.slide[data-index="0"] main>section.home-location:last-child{background:var(--tint);border-top:1px solid var(--line);padding:32px 5% 36px}.home-location h2{border-left:4px solid var(--accent);padding-left:14px;line-height:1.2;margin:0 0 18px}.home-location p{margin:0 0 18px}.home-location .cta{margin:0}@media(min-width:760px){.slide[data-index="0"] .home-gallery{padding:64px 5%}.slide[data-index="0"] main>section.home-location:last-child{padding:48px 5%}.home-location .cta{max-width:320px}}
+
+/* v38 typography hierarchy */
+.hero small{color:#9cd9bf}.hours .twocol .visit-copy{font-weight:600}.hours .twocol .visit-copy strong{font-weight:400}
